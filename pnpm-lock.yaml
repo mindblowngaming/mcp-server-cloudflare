@@ -55,7 +55,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -72,8 +72,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -104,7 +104,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -121,8 +121,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -153,7 +153,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -170,8 +170,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -202,7 +202,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -219,8 +219,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -251,7 +251,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -265,8 +265,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -337,7 +337,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -354,8 +354,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -389,7 +389,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -406,8 +406,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -438,7 +438,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -455,8 +455,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       mime:
         specifier: 4.0.6
         version: 4.0.6
@@ -490,7 +490,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -507,8 +507,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       mime:
         specifier: 4.0.6
         version: 4.0.6
@@ -542,7 +542,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -559,8 +559,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -591,7 +591,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -608,8 +608,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -640,10 +640,10 @@ importers:
         version: 0.0.5
       '@hono/node-server':
         specifier: 1.13.8
-        version: 1.13.8(hono@4.7.6)
+        version: 1.13.8(hono@4.11.4)
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -672,8 +672,8 @@ importers:
         specifier: 0.25.1
         version: 0.25.1
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       mime:
         specifier: 4.0.6
         version: 4.0.6
@@ -742,8 +742,8 @@ importers:
         specifier: 9.1.2
         version: 9.1.2
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       start-server-and-test:
         specifier: 2.0.11
         version: 2.0.11
@@ -783,7 +783,7 @@ importers:
         version: 5.0.2
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -800,8 +800,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       zod:
         specifier: 3.24.2
         version: 3.24.2
@@ -908,7 +908,7 @@ importers:
         version: 0.0.5
       '@hono/zod-validator':
         specifier: 0.4.3
-        version: 0.4.3(hono@4.7.6)(zod@3.24.2)
+        version: 0.4.3(hono@4.11.4)(zod@3.24.2)
       '@modelcontextprotocol/sdk':
         specifier: 1.10.2
         version: 1.10.2
@@ -922,8 +922,8 @@ importers:
         specifier: 4.2.0
         version: 4.2.0
       hono:
-        specifier: 4.7.6
-        version: 4.7.6
+        specifier: 4.11.4
+        version: 4.11.4
       toucan-js:
         specifier: 4.1.1
         version: 4.1.1
@@ -2228,8 +2228,8 @@ packages:
     resolution: {integrity: sha512-bwy0MGW55bG41VqxxypOsdSdGqLwXPI/focwgTYCFMbdUiBAxLg9CFzG08sz2aqzknwiX7Hkl0bQENjg8iLByw==}
     engines: {node: '>=8'}
 
-  detect-libc@2.0.4:
-    resolution: {integrity: sha512-3UDv+G9CsCKO1WKMGw9fwq/SWJYbI0c5Y7LU1AXYoDdbhE2AHQ6N6Nb34sG8Fj7T5APy8qXDCKuuIHd1BR0tVA==}
+  detect-libc@2.1.2:
+    resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
   devalue@4.3.3:
@@ -2755,8 +2755,8 @@ packages:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
 
-  hono@4.7.6:
-    resolution: {integrity: sha512-564rVzELU+9BRqqx5k8sT2NFwGD3I3Vifdb6P7CmM6FiarOSY+fDC+6B+k9wcCb86ReoayteZP2ki0cRLN1jbw==}
+  hono@4.11.4:
+    resolution: {integrity: sha512-U7tt8JsyrxSRKspfhtLET79pU8K+tInj5QZXs1jSugO1Vq5dFj3kmZsRldo29mTBfcjDRVRXrEZ6LS63Cog9ZA==}
     engines: {node: '>=16.9.0'}
 
   hosted-git-info@8.0.2:
@@ -3253,6 +3253,7 @@ packages:
   node-domexception@1.0.0:
     resolution: {integrity: sha512-/jKZoMpw0F8GRwl4/eLROPA3cfcXtLApP0QzLmUT/HuPCZWyB7IY9ZrMeKw2O/nFIqPQB3PVM9aYm0F312AXDQ==}
     engines: {node: '>=10.5.0'}
+    deprecated: Use your platform's native DOMException instead
 
   node-fetch@2.7.0:
     resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
@@ -4652,13 +4653,13 @@ snapshots:
     dependencies:
       '@hapi/hoek': 9.3.0
 
-  '@hono/node-server@1.13.8(hono@4.7.6)':
+  '@hono/node-server@1.13.8(hono@4.11.4)':
     dependencies:
-      hono: 4.7.6
+      hono: 4.11.4
 
-  '@hono/zod-validator@0.4.3(hono@4.7.6)(zod@3.24.2)':
+  '@hono/zod-validator@0.4.3(hono@4.11.4)(zod@3.24.2)':
     dependencies:
-      hono: 4.7.6
+      hono: 4.11.4
       zod: 3.24.2
 
   '@humanwhocodes/config-array@0.11.14':
@@ -5498,7 +5499,7 @@ snapshots:
   detect-libc@2.0.3:
     optional: true
 
-  detect-libc@2.0.4:
+  detect-libc@2.1.2:
     optional: true
 
   devalue@4.3.3: {}
@@ -6172,7 +6173,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.7.6: {}
+  hono@4.11.4: {}
 
   hosted-git-info@8.0.2:
     dependencies:
@@ -6427,7 +6428,7 @@ snapshots:
 
   lightningcss@1.29.2:
     dependencies:
-      detect-libc: 2.0.4
+      detect-libc: 2.1.2
     optionalDependencies:
       lightningcss-darwin-arm64: 1.29.2
       lightningcss-darwin-x64: 1.29.2
