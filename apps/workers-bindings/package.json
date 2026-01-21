@@ -22,7 +22,7 @@
 		"marked": "15.0.7",
 		"typescript": "5.5.4",
 		"vitest": "3.0.9",
-		"wrangler": "4.10.0"
+		"wrangler": "4.59.1"
 	},
 	"dependencies": {
 		"@cloudflare/workers-oauth-provider": "0.0.5",
