@@ -46,6 +46,6 @@
 		"concurrently": "9.1.2",
 		"mock-fs": "5.5.0",
 		"start-server-and-test": "2.0.11",
-		"wrangler": "4.10.0"
+		"wrangler": "4.59.1"
 	}
 }

@@ -30,6 +30,6 @@
 		"@sentry/types": "8.9.2",
 		"@vitest/ui": "3.0.9",
 		"vitest": "3.0.9",
-		"wrangler": "4.10.0"
+		"wrangler": "4.59.1"
 	}
 }
